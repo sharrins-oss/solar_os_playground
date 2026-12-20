@@ -1265,6 +1265,30 @@
       "version": "1.0.0"
     },
     {
+      "archive": "packages/weather-air/1.0.0/weather-air-1.0.0.sopkg",
+      "author": "Stephen Harrington",
+      "category": "utilities",
+      "description": "Weather and air quality for e-paper. Touch or keyboard, next hours, PM2.5, PM10, NO2, ozone, indoor readings.",
+      "entry": "weather.lua",
+      "id": "weather-air",
+      "min_solaros": "4.19.1",
+      "name": "Weather and Air Quality",
+      "requires": [
+        "gfx",
+        "wifi"
+      ],
+      "runtime": "lua",
+      "sha256": "e15963cb0212117bcffcc8fc733d798f7597902efcdc03705f1ac58bade8111e",
+      "size": 12019,
+      "tags": [
+        "air-quality",
+        "e-paper",
+        "open-meteo",
+        "weather"
+      ],
+      "version": "1.0.0"
+    },
+    {
       "archive": "packages/wikipedia/1.0.3/wikipedia-1.0.3.sopkg",
       "author": "Victor Khaze",
       "category": "utilities",

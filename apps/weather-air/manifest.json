@@ -1,0 +1,21 @@
+{
+  "id": "weather-air",
+  "name": "Weather and Air Quality",
+  "version": "1.0.0",
+  "runtime": "lua",
+  "entry": "weather.lua",
+  "category": "utilities",
+  "description": "Weather and air quality for e-paper. Touch or keyboard, next hours, PM2.5, PM10, NO2, ozone, indoor readings.",
+  "author": "Stephen Harrington",
+  "min_solaros": "4.19.1",
+  "tags": [
+    "weather",
+    "air-quality",
+    "open-meteo",
+    "e-paper"
+  ],
+  "requires": [
+    "gfx",
+    "wifi"
+  ]
+}
